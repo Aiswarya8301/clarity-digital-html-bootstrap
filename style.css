@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #05051b;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #05051b;
+    padding: 17px 0;
+}
+
+.navbar-box {
+    background-color: #1d1b35;
+    border-radius: 50px;
+    padding: 8px 25px;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-link {
+    color: #c4c2d5;
+    margin: 0 10px;
+    font-size: 15px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #5149d8; ;
+    text-decoration: underline;
+    
+}
+
+.nav-btn,
+.primary-btn {
+    background-color: #5149d8;
+    color: white;
+    border-radius: 30px;
+    padding: 11px 23px;
+}
+
+.nav-btn:hover,
+.primary-btn:hover {
+    background-color: #6a60f0;
+    color: white;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 120px 0 65px;
+    min-height: 660px;
+    background-color: #05051b;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    color: #c0bfd0;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.primary-btn {
+    padding: 17px 32px;
+    font-weight: 600;
+}
+
+.secondary-btn {
+    color: #7168ed;
+    border: 2px solid #5149d8;
+    border-radius: 30px;
+    padding: 15px 30px;
+}
+
+.secondary-btn:hover {
+    background-color: #5149d8;
+    color: white;
+}
+
+/* Statistics */
+.stats h2 {
+    color: #5a51df;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.stats span {
+    color: #aaa9bf;
+    font-size: 13px;
+}
+
+/* Hero Image */
+.hero-image {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+
+    .navbar-box {
+        border-radius: 20px;
+    }
+
+    .nav-btn {
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    .hero-section {
+        padding: 70px 0 40px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        margin-top: 45px;
+    }
+
+    .stats {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .stats span {
+        font-size: 10px;
+    }
+}
